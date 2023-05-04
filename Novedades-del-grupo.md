@@ -1,0 +1,1 @@
+Dejamos constancia de que la compañera Maria de los Angeles Gonzalez, por propia voluntad ha decidido dejar de interar el grupo.
